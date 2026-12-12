@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Cartographer — 7 Charts, 3 Keys, 1 Rising Tide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="shell">
+  <section id="stage">
+    <canvas id="board" width="736" height="640"></canvas>
+    <div id="banner" class="hidden">
+      <h1 id="banner-title">Tideglass Cartographer</h1>
+      <p id="banner-sub">7 Charts &middot; 3 Keys &middot; 1 Rising Tide</p>
+      <p id="banner-body"></p>
+      <button id="banner-btn" type="button">Begin charting</button>
+    </div>
+  </section>
+  <aside id="side">
+    <h2>TIDEGLASS<br>CARTOGRAPHER</h2>
+    <div class="stat"><span>TIME</span><strong id="s-time">--</strong></div>
+    <div class="stat"><span>STEPS</span><strong id="s-steps">0</strong></div>
+    <div class="stat"><span>KEYS</span><strong id="s-keys">—</strong></div>
+    <div class="stat"><span>GEMS</span><strong id="s-gems">0 / 12</strong></div>
+    <div class="stat"><span>LEVEL</span><strong id="s-level">1 / 7</strong></div>
+    <div class="stat"><span>CHARTED</span><strong id="s-charted">0%</strong></div>
+    <label class="bar-label">STAMINA <span>(hold Shift)</span></label>
+    <div class="bar"><div id="stamina-fill"></div></div>
+    <label class="bar-label">TIDE</label>
+    <div class="bar tide"><div id="tide-fill"></div></div>
+    <canvas id="minimap" width="208" height="150"></canvas>
+    <button id="ping" type="button">Compass ping (C) &middot; <span id="pings">3</span> left &middot; +5s</button>
+    <p id="msg">WASD / arrows to walk. Click a tile to chart a path. Sprint with Shift.</p>
+    <p class="legend">
+      <i class="dot crimson"></i><i class="dot amber"></i><i class="dot violet"></i>
+      keys open matching doors &middot; <i class="gem"></i> 12 gems &middot; blue rows are flooded: slow, and the clock drains double.
+    </p>
+  </aside>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
